@@ -96,5 +96,16 @@ footer p { margin:4px 0; }
     <p>© 2026 After Hours Dev Studio · <a href="/">More apps</a> · <a href="mailto:hello@afterhoursdevstudio.com">hello@afterhoursdevstudio.com</a></p>
     <p>After Hours Dev Studio is the independent app studio of Anthony Compofelice, an app developer based in Houston, Texas.</p>
   </div></footer>
+  <script>
+  // Ad campaigns: /<app>/?ct=<campaign> sends App Store taps through Apple's campaign link (provider token
+  // 1600444) so App Store Connect > Analytics > Campaigns counts those downloads. No ct = links unchanged.
+  (function () {
+    var ct = new URLSearchParams(location.search).get('ct');
+    if (!ct || !/^[A-Za-z0-9_-]{1,40}$/.test(ct)) return;
+    var links = document.querySelectorAll('a[href*="apps.apple.com"][href*="id6817339425"]');
+    for (var i = 0; i < links.length; i++)
+      links[i].href = 'https://apps.apple.com/app/apple-store/id6817339425?pt=1600444&ct=' + ct + '&mt=8';
+  })();
+  </script>
 </body>
 </html>

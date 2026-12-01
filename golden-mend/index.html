@@ -3,11 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Golden Mend: Support | After Hours Dev Studio</title>
-  <meta name="description" content="Golden Mend: break beautiful ceramics and snow globes, then mend them with gold. Support for the After Hours Dev Studio game.">
+  <title>Golden Mend: Kintsugi: Support | After Hours Dev Studio</title>
+  <meta name="description" content="Golden Mend: Kintsugi: Support. Golden Mend: Kintsugi is an app by After Hours Dev Studio.">
   <link rel="canonical" href="https://afterhoursdevstudio.com/golden-mend/">
   <link rel="icon" href="/icons/golden-mend.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="apple-itunes-app" content="app-id=6841112809">
   <style>
 :root { --bg:#100e24; --bg2:#1a1538; --panel:#1e1940; --ink:#f6f2ea; --muted:#b4aecb; --line:rgba(255,255,255,.12);
         --gold:#ffc466; --gold-ink:#2a1d00; --link:#ffd38c; }
@@ -49,29 +50,41 @@ footer p { margin:4px 0; }
 <body>
   <header class="nav"><div class="wrap">
     <a class="brand" href="/"><img src="/avatar.png" alt="">After Hours Dev Studio</a>
-    <nav aria-label="Golden Mend"><a href="https://afterhoursdevstudio.com/golden-mend/" aria-current="page">Support</a><a href="https://afterhoursdevstudio.com/golden-mend/privacy/">Privacy</a></nav>
+    <nav aria-label="Golden Mend: Kintsugi"><a href="https://afterhoursdevstudio.com/golden-mend/" aria-current="page">Support</a><a href="https://afterhoursdevstudio.com/golden-mend/privacy/">Privacy</a></nav>
   </div></header>
   <main class="wrap">
-    <div class="apphead"><img src="/icons/golden-mend.png" alt=""><div><h1>Golden Mend</h1>
+    <div class="apphead"><img src="/icons/golden-mend.png" alt=""><div><h1>Golden Mend: Kintsugi</h1>
       <p>An After Hours Dev Studio app</p></div></div>
-    
+    <div class="badges"><a href="https://apps.apple.com/us/app/id6841112809"><img src="/appstore-badge.svg" alt="Download on the App Store"></a></div>
     
     <div class="content">
 <h1>Golden Mend</h1>
 <p>Break beautiful things, then mend them with gold. Fit every shard of a celadon tea bowl, a blue and white vase or a winter snow globe back together, trace the cracks with gold in the Japanese art of kintsugi, and keep each finished piece on your atelier shelf.</p>
 <p><a href="https://afterhoursdevstudio.com/golden-mend/privacy/">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a> · <a href="mailto:hello@afterhoursdevstudio.com">Support</a></p>
+
     </div>
     <section class="help" id="contact">
       <h2>Need help?</h2>
       <p>Questions, bug reports, purchase problems or ideas: email us. It helps to include your device model,
          iOS or Android version and the app version.</p>
-      <a class="btn" href="mailto:hello@afterhoursdevstudio.com?subject=Golden%20Mend%20support">Email hello@afterhoursdevstudio.com</a>
+      <a class="btn" href="mailto:hello@afterhoursdevstudio.com?subject=Golden%20Mend%3A%20Kintsugi%20support">Email hello@afterhoursdevstudio.com</a>
     </section>
   </main>
   <footer><div class="wrap">
-    <p>Golden Mend · <a href="https://afterhoursdevstudio.com/golden-mend/">Support</a> · <a href="https://afterhoursdevstudio.com/golden-mend/privacy/">Privacy Policy</a></p>
+    <p>Golden Mend: Kintsugi · <a href="https://afterhoursdevstudio.com/golden-mend/">Support</a> · <a href="https://afterhoursdevstudio.com/golden-mend/privacy/">Privacy Policy</a></p>
     <p>© 2026 After Hours Dev Studio · <a href="/">More apps</a> · <a href="mailto:hello@afterhoursdevstudio.com">hello@afterhoursdevstudio.com</a></p>
     <p>After Hours Dev Studio is the independent app studio of Anthony Compofelice, an app developer based in Houston, Texas.</p>
   </div></footer>
+  <script>
+  // Ad campaigns: /<app>/?ct=<campaign> sends App Store taps through Apple's campaign link (provider token
+  // 1600444) so App Store Connect > Analytics > Campaigns counts those downloads. No ct = links unchanged.
+  (function () {
+    var ct = new URLSearchParams(location.search).get('ct');
+    if (!ct || !/^[A-Za-z0-9_-]{1,40}$/.test(ct)) return;
+    var links = document.querySelectorAll('a[href*="apps.apple.com"][href*="id6841112809"]');
+    for (var i = 0; i < links.length; i++)
+      links[i].href = 'https://apps.apple.com/app/apple-store/id6841112809?pt=1600444&ct=' + ct + '&mt=8';
+  })();
+  </script>
 </body>
 </html>

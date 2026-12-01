@@ -3,11 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Golden Mend: Privacy Policy | After Hours Dev Studio</title>
-  <meta name="description" content="Golden Mend: Privacy Policy. Golden Mend is an app by After Hours Dev Studio.">
+  <title>Golden Mend: Kintsugi: Privacy Policy | After Hours Dev Studio</title>
+  <meta name="description" content="Golden Mend: Kintsugi: Privacy Policy. Golden Mend: Kintsugi is an app by After Hours Dev Studio.">
   <link rel="canonical" href="https://afterhoursdevstudio.com/golden-mend/privacy/">
   <link rel="icon" href="/icons/golden-mend.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="apple-itunes-app" content="app-id=6841112809">
   <style>
 :root { --bg:#100e24; --bg2:#1a1538; --panel:#1e1940; --ink:#f6f2ea; --muted:#b4aecb; --line:rgba(255,255,255,.12);
         --gold:#ffc466; --gold-ink:#2a1d00; --link:#ffd38c; }
@@ -49,7 +50,7 @@ footer p { margin:4px 0; }
 <body>
   <header class="nav"><div class="wrap">
     <a class="brand" href="/"><img src="/avatar.png" alt="">After Hours Dev Studio</a>
-    <nav aria-label="Golden Mend"><a href="https://afterhoursdevstudio.com/golden-mend/">Support</a><a href="https://afterhoursdevstudio.com/golden-mend/privacy/" aria-current="page">Privacy</a></nav>
+    <nav aria-label="Golden Mend: Kintsugi"><a href="https://afterhoursdevstudio.com/golden-mend/">Support</a><a href="https://afterhoursdevstudio.com/golden-mend/privacy/" aria-current="page">Privacy</a></nav>
   </div></header>
   <main class="wrap">
     <div class="content">
@@ -69,14 +70,26 @@ footer p { margin:4px 0; }
 <p>If this policy changes, the updated version will be posted on this page with a new effective date.</p>
 <h2>Contact</h2>
 <p>Email <a href="mailto:hello@afterhoursdevstudio.com">hello@afterhoursdevstudio.com</a>.</p>
+
     </div>
     <section class="help"><h2>Questions?</h2>
       <p>Email <a href="mailto:hello@afterhoursdevstudio.com">hello@afterhoursdevstudio.com</a>.</p></section>
   </main>
   <footer><div class="wrap">
-    <p>Golden Mend · <a href="https://afterhoursdevstudio.com/golden-mend/">Support</a> · <a href="https://afterhoursdevstudio.com/golden-mend/privacy/">Privacy Policy</a></p>
+    <p>Golden Mend: Kintsugi · <a href="https://afterhoursdevstudio.com/golden-mend/">Support</a> · <a href="https://afterhoursdevstudio.com/golden-mend/privacy/">Privacy Policy</a></p>
     <p>© 2026 After Hours Dev Studio · <a href="/">More apps</a> · <a href="mailto:hello@afterhoursdevstudio.com">hello@afterhoursdevstudio.com</a></p>
     <p>After Hours Dev Studio is the independent app studio of Anthony Compofelice, an app developer based in Houston, Texas.</p>
   </div></footer>
+  <script>
+  // Ad campaigns: /<app>/?ct=<campaign> sends App Store taps through Apple's campaign link (provider token
+  // 1600444) so App Store Connect > Analytics > Campaigns counts those downloads. No ct = links unchanged.
+  (function () {
+    var ct = new URLSearchParams(location.search).get('ct');
+    if (!ct || !/^[A-Za-z0-9_-]{1,40}$/.test(ct)) return;
+    var links = document.querySelectorAll('a[href*="apps.apple.com"][href*="id6841112809"]');
+    for (var i = 0; i < links.length; i++)
+      links[i].href = 'https://apps.apple.com/app/apple-store/id6841112809?pt=1600444&ct=' + ct + '&mt=8';
+  })();
+  </script>
 </body>
 </html>

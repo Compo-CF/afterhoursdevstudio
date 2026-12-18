@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-10",
+  "updated": "2026-12-18",
   "studio": "After Hours Dev Studio",
   "featured": "cosmica",
   "providerToken": "1600444",
@@ -58,13 +58,23 @@
       "accent": "#785FA9"
     },
     {
+      "id": "loop-and-bloom",
+      "appStoreID": "6836013729",
+      "name": "Loop & Bloom",
+      "tagline": "Connect the seeds, close the loop, watch the garden bloom.",
+      "iconURL": "https://afterhoursdevstudio.com/icons/loop-and-bloom.png",
+      "url": "https://apps.apple.com/app/id6836013729?pt=1600444",
+      "sortWeight": 50,
+      "accent": "#82647D"
+    },
+    {
       "id": "neatly",
       "appStoreID": "6832097718",
       "name": "Neatly: Cozy Organizing",
       "tagline": "Cozy organizing puzzles. Put every little thing in its place.",
       "iconURL": "https://afterhoursdevstudio.com/icons/neatly.png",
       "url": "https://apps.apple.com/app/id6832097718?pt=1600444",
-      "sortWeight": 50,
+      "sortWeight": 60,
       "accent": "#9C6D4B",
       "playPackage": "com.compofelice.neatly",
       "playURL": "https://play.google.com/store/apps/details?id=com.compofelice.neatly"
@@ -76,7 +86,7 @@
       "tagline": "Idle retro racer. Chase your own ghost lap.",
       "iconURL": "https://afterhoursdevstudio.com/icons/ghostline.png",
       "url": "https://apps.apple.com/app/id6830660705?pt=1600444",
-      "sortWeight": 60,
+      "sortWeight": 70,
       "accent": "#78375D"
     },
     {
@@ -86,7 +96,7 @@
       "tagline": "Alchemy roguelite deckbuilder. Brew, combine, survive.",
       "iconURL": "https://afterhoursdevstudio.com/icons/alchemica.png",
       "url": "https://apps.apple.com/app/id6821057970?pt=1600444",
-      "sortWeight": 70,
+      "sortWeight": 80,
       "accent": "#70416E"
     },
     {
@@ -96,7 +106,7 @@
       "tagline": "Cozy logic puzzles. Find the hidden puppies.",
       "iconURL": "https://afterhoursdevstudio.com/icons/pupdoku.png",
       "url": "https://apps.apple.com/app/id6797896315?pt=1600444",
-      "sortWeight": 80,
+      "sortWeight": 90,
       "accent": "#E8893A"
     },
     {
@@ -106,7 +116,7 @@
       "tagline": "Lead a conga line of rescued critters.",
       "iconURL": "https://afterhoursdevstudio.com/icons/critter-conga.png",
       "url": "https://apps.apple.com/app/id6817339425?pt=1600444",
-      "sortWeight": 90,
+      "sortWeight": 100,
       "accent": "#E0508A",
       "playPackage": "com.compofelice.critterconga",
       "playURL": "https://play.google.com/store/apps/details?id=com.compofelice.critterconga"

@@ -28,23 +28,13 @@
       "accent": "#F2B32A"
     },
     {
-      "id": "hyperscale",
-      "appStoreID": "6844774332",
-      "name": "Hyperscale: Idle Data Center",
-      "tagline": "Build an AI data center. Balance power, heat and the neighbors.",
-      "iconURL": "https://afterhoursdevstudio.com/icons/hyperscale.png",
-      "url": "https://apps.apple.com/app/id6844774332?pt=1600444",
-      "sortWeight": 20,
-      "accent": "#E5484D"
-    },
-    {
       "id": "rally-club",
       "appStoreID": "6844751796",
       "name": "Rally Club: Idle Tennis",
       "tagline": "Idle tennis: tap on the bounce, build a club, become a Legend.",
       "iconURL": "https://afterhoursdevstudio.com/icons/rally-club.png",
       "url": "https://apps.apple.com/app/id6844751796?pt=1600444",
-      "sortWeight": 30,
+      "sortWeight": 20,
       "accent": "#3FA34D"
     },
     {
@@ -54,7 +44,7 @@
       "tagline": "Hit the ramps, nail the landing and keep your engine off the redline.",
       "iconURL": "https://afterhoursdevstudio.com/icons/redline-rider.png",
       "url": "https://apps.apple.com/app/id6842473170?pt=1600444",
-      "sortWeight": 40,
+      "sortWeight": 30,
       "accent": "#D9572B"
     },
     {
@@ -64,7 +54,7 @@
       "tagline": "Mend broken pottery and snow globes with gold.",
       "iconURL": "https://afterhoursdevstudio.com/icons/golden-mend.png",
       "url": "https://apps.apple.com/app/id6841112809?pt=1600444",
-      "sortWeight": 50,
+      "sortWeight": 40,
       "accent": "#B8893A"
     },
     {
@@ -74,7 +64,7 @@
       "tagline": "Merge your way to a Texas BBQ town. Real-time smokers.",
       "iconURL": "https://afterhoursdevstudio.com/icons/low-and-slow.png",
       "url": "https://apps.apple.com/app/id6823629432?pt=1600444",
-      "sortWeight": 60,
+      "sortWeight": 50,
       "accent": "#C8562B"
     },
     {
@@ -84,7 +74,7 @@
       "tagline": "A world tour of classic solitaire. Six games, every deal winnable.",
       "iconURL": "https://afterhoursdevstudio.com/icons/wanderdeck.png",
       "url": "https://apps.apple.com/app/id6836925909?pt=1600444",
-      "sortWeight": 70,
+      "sortWeight": 60,
       "accent": "#785FA9"
     },
     {
@@ -94,7 +84,7 @@
       "tagline": "Connect the seeds, close the loop, watch the garden bloom.",
       "iconURL": "https://afterhoursdevstudio.com/icons/loop-and-bloom.png",
       "url": "https://apps.apple.com/app/id6836013729?pt=1600444",
-      "sortWeight": 80,
+      "sortWeight": 70,
       "accent": "#82647D"
     },
     {
@@ -104,7 +94,7 @@
       "tagline": "Cozy organizing puzzles. Put every little thing in its place.",
       "iconURL": "https://afterhoursdevstudio.com/icons/neatly.png",
       "url": "https://apps.apple.com/app/id6832097718?pt=1600444",
-      "sortWeight": 90,
+      "sortWeight": 80,
       "accent": "#9C6D4B",
       "playPackage": "com.compofelice.neatly",
       "playURL": "https://play.google.com/store/apps/details?id=com.compofelice.neatly"
@@ -116,7 +106,7 @@
       "tagline": "Idle retro racer. Chase your own ghost lap.",
       "iconURL": "https://afterhoursdevstudio.com/icons/ghostline.png",
       "url": "https://apps.apple.com/app/id6830660705?pt=1600444",
-      "sortWeight": 100,
+      "sortWeight": 90,
       "accent": "#78375D"
     },
     {
@@ -126,7 +116,7 @@
       "tagline": "Alchemy roguelite deckbuilder. Brew, combine, survive.",
       "iconURL": "https://afterhoursdevstudio.com/icons/alchemica.png",
       "url": "https://apps.apple.com/app/id6821057970?pt=1600444",
-      "sortWeight": 110,
+      "sortWeight": 100,
       "accent": "#70416E"
     },
     {
@@ -136,7 +126,7 @@
       "tagline": "Cozy logic puzzles. Find the hidden puppies.",
       "iconURL": "https://afterhoursdevstudio.com/icons/pupdoku.png",
       "url": "https://apps.apple.com/app/id6797896315?pt=1600444",
-      "sortWeight": 120,
+      "sortWeight": 110,
       "accent": "#E8893A"
     },
     {
@@ -146,7 +136,7 @@
       "tagline": "Lead a conga line of rescued critters.",
       "iconURL": "https://afterhoursdevstudio.com/icons/critter-conga.png",
       "url": "https://apps.apple.com/app/id6817339425?pt=1600444",
-      "sortWeight": 130,
+      "sortWeight": 120,
       "accent": "#E0508A",
       "playPackage": "com.compofelice.critterconga",
       "playURL": "https://play.google.com/store/apps/details?id=com.compofelice.critterconga"

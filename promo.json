@@ -95,7 +95,9 @@
       "iconURL": "https://afterhoursdevstudio.com/icons/loop-and-bloom.png",
       "url": "https://apps.apple.com/app/id6836013729?pt=1600444",
       "sortWeight": 80,
-      "accent": "#82647D"
+      "accent": "#82647D",
+      "playPackage": "com.compofelice.loopandbloom",
+      "playURL": "https://play.google.com/store/apps/details?id=com.compofelice.loopandbloom"
     },
     {
       "id": "neatly",

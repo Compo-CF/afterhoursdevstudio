@@ -15,7 +15,9 @@
       "url": "https://apps.apple.com/app/id6784340038?pt=1600444",
       "sortWeight": 0,
       "accent": "#9B5CF6",
-      "featured": true
+      "featured": true,
+      "playPackage": "com.compofelice.cosmica",
+      "playURL": "https://play.google.com/store/apps/details?id=com.compofelice.cosmica"
     },
     {
       "id": "farebox",
@@ -95,7 +97,9 @@
       "iconURL": "https://afterhoursdevstudio.com/icons/wanderdeck.png",
       "url": "https://apps.apple.com/app/id6836925909?pt=1600444",
       "sortWeight": 80,
-      "accent": "#785FA9"
+      "accent": "#785FA9",
+      "playPackage": "com.compofelice.wanderdeck",
+      "playURL": "https://play.google.com/store/apps/details?id=com.compofelice.wanderdeck"
     },
     {
       "id": "loop-and-bloom",
@@ -129,7 +133,9 @@
       "iconURL": "https://afterhoursdevstudio.com/icons/ghostline.png",
       "url": "https://apps.apple.com/app/id6830660705?pt=1600444",
       "sortWeight": 110,
-      "accent": "#78375D"
+      "accent": "#78375D",
+      "playPackage": "com.compofelice.ghostline",
+      "playURL": "https://play.google.com/store/apps/details?id=com.compofelice.ghostline"
     },
     {
       "id": "alchemica",

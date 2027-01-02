@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-23",
+  "updated": "2027-01-02",
   "studio": "After Hours Dev Studio",
   "featured": "cosmica",
   "providerToken": "1600444",
@@ -121,9 +121,7 @@
       "iconURL": "https://afterhoursdevstudio.com/icons/neatly.png",
       "url": "https://apps.apple.com/app/id6832097718?pt=1600444",
       "sortWeight": 100,
-      "accent": "#9C6D4B",
-      "playPackage": "com.compofelice.neatly",
-      "playURL": "https://play.google.com/store/apps/details?id=com.compofelice.neatly"
+      "accent": "#9C6D4B"
     },
     {
       "id": "ghostline",
